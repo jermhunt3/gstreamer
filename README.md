@@ -582,3 +582,5 @@ gst-launch-1.0.exe videotestsrc ! glimagesink
 A file named `.vscode/launch.json.sample` can be used as a reference to debug and run
 GStreamer applications such as `gst-launch-1.0`. You just have to copy the file to
 `.vscode/launch.json` to enable the debugging session in Visual Studio Code.
+
+- Handle the case when the external service returns an empty list
