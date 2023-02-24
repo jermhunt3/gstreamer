@@ -584,3 +584,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 `.vscode/launch.json` to enable the debugging session in Visual Studio Code.
 
 - Handle the case when the external service returns an empty list
+
+- Refactor utils to use a single source of truth for default values
