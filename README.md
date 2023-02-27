@@ -590,3 +590,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Bump the library version and pin the dependency in requirements
 
 - Remove redundant check that was already covered by the validator
+
+- Correct the comparison that was using the wrong operator
