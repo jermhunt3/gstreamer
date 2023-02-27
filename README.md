@@ -592,3 +592,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Remove redundant check that was already covered by the validator
 
 - Correct the comparison that was using the wrong operator
+
+- Refactor the helper to accept an optional callback for progress
