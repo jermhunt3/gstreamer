@@ -8,3 +8,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Add validation for the config schema before applying settings
+
+# Refactor exports so the public API is clearer and easier to use

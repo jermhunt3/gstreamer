@@ -594,3 +594,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Correct the comparison that was using the wrong operator
 
 - Refactor the helper to accept an optional callback for progress
+
+- Correct the logic that determined whether to use cache or not
