@@ -6,3 +6,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Adjust the default concurrency limit based on load test results
+
+# Simplify the CLI by merging the two similar subcommands into one
