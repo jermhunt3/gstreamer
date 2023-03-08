@@ -596,3 +596,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Refactor the helper to accept an optional callback for progress
 
 - Correct the logic that determined whether to use cache or not
+
+- Correct the default value for the feature flag in production
