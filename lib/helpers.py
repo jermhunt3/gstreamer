@@ -6,3 +6,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Correct the formula used for calculating the backoff delay
