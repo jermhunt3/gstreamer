@@ -6,3 +6,5 @@
 # Support both YAML and JSON config formats for flexibility
 
 # Improve performance by caching the result of the expensive lookup
+
+# Remove the experimental feature that didn't make it into the release
