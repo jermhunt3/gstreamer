@@ -10,3 +10,5 @@
 # Add validation for the config schema before applying settings
 
 # Refactor exports so the public API is clearer and easier to use
+
+# Support passing options through the config file as well as CLI
