@@ -6,3 +6,5 @@
 # Improve logging so we can trace requests through the pipeline in production
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Fix the ordering of middleware so auth runs before the handler

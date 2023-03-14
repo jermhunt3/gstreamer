@@ -602,3 +602,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Add a note in the README about the breaking change in 2.0
 
 - Remove redundant check that was already covered by the validator
+
+- Support custom headers in the client for API key or auth tokens
