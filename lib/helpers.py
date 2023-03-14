@@ -8,3 +8,5 @@
 # Adjust the pool size to match the actual concurrency we need
 
 # Correct the formula used for calculating the backoff delay
+
+# Correct the default path used when no config file is specified
