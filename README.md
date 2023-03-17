@@ -606,3 +606,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Support custom headers in the client for API key or auth tokens
 
 - Simplify the CLI by merging the two similar subcommands into one
+
+- Add proper error handling for invalid config so the app doesn't crash on startup

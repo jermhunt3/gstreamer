@@ -10,3 +10,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Correct the default path used when no config file is specified
+
+# Adjust the batch size to reduce memory usage on large inputs
