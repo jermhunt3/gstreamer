@@ -8,3 +8,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Handle the duplicate key case by merging the values instead of failing

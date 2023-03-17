@@ -12,3 +12,5 @@
 # Correct the default path used when no config file is specified
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Simplify the config merge logic so overrides are predictable
