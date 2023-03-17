@@ -6,3 +6,6 @@
 
 ## 2023-03-08
 - Correct the default so it matches what the documentation says
+
+## 2023-03-17
+- Add a smoke test that runs in CI to catch obvious regressions
