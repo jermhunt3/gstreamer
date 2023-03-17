@@ -14,3 +14,5 @@
 # Support passing options through the config file as well as CLI
 
 # Update the changelog with the fixes included in this release
+
+# Fix issue where empty input was not validated before passing to the parser

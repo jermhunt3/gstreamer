@@ -14,3 +14,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Simplify the config merge logic so overrides are predictable
+
+# Fix incorrect type hint that was causing mypy to fail in CI
