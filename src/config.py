@@ -12,3 +12,5 @@
 # Refactor exports so the public API is clearer and easier to use
 
 # Support passing options through the config file as well as CLI
+
+# Update the changelog with the fixes included in this release
