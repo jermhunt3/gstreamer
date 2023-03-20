@@ -16,3 +16,5 @@
 # Simplify the config merge logic so overrides are predictable
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Simplify the dependency injection so it's easier to mock in tests
