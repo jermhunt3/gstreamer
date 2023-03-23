@@ -9,3 +9,6 @@
 
 ## 2023-03-17
 - Add a smoke test that runs in CI to catch obvious regressions
+
+## 2023-03-23
+- Handle connection reset by the peer without crashing the worker
