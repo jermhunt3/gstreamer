@@ -610,3 +610,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Add proper error handling for invalid config so the app doesn't crash on startup
 
 - Fix the encoding issue when reading config files with non-ASCII
+
+- Refactor error handling to use a custom exception hierarchy
