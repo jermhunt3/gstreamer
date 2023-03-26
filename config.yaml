@@ -14,3 +14,5 @@
 # Bump version to 1.2.0 and add changelog entry for the new features
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Handle edge case when the response body is empty but status is 200

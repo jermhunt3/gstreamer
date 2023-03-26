@@ -12,3 +12,6 @@
 
 ## 2023-03-23
 - Handle connection reset by the peer without crashing the worker
+
+## 2023-03-26
+- Improve the CLI help text so it's clear how to use each option
