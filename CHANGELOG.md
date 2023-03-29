@@ -15,3 +15,6 @@
 
 ## 2023-03-26
 - Improve the CLI help text so it's clear how to use each option
+
+## 2023-03-29
+- Add integration tests for the new export endpoint

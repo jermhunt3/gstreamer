@@ -614,3 +614,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Refactor error handling to use a custom exception hierarchy
 
 - Fix the test that was flaky due to reliance on system time
+
+- Fix issue where empty input was not validated before passing to the parser
