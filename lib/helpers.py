@@ -20,3 +20,5 @@
 # Simplify the dependency injection so it's easier to mock in tests
 
 # Support passing secrets via a separate file for security
+
+# Handle connection reset by the peer without crashing the worker
