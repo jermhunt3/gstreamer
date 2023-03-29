@@ -16,3 +16,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Implement fallback to default value when config key is missing
+
+# Correct the default value for the feature flag in production
