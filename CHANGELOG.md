@@ -18,3 +18,6 @@
 
 ## 2023-03-29
 - Add integration tests for the new export endpoint
+
+## 2023-04-01
+- Add integration test that covers the full flow from request to response
