@@ -18,3 +18,5 @@
 # Implement fallback to default value when config key is missing
 
 # Correct the default value for the feature flag in production
+
+# Add validation for the config schema before applying settings
