@@ -22,3 +22,5 @@
 # Support passing secrets via a separate file for security
 
 # Handle connection reset by the peer without crashing the worker
+
+# Bump dependency to get the security fix for the reported CVE
