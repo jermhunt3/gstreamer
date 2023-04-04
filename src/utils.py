@@ -10,3 +10,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Simplify the CLI by merging the two similar subcommands into one
