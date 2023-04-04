@@ -12,3 +12,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Remove the feature flag now that the feature is fully rolled out

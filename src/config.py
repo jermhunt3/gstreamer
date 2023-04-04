@@ -24,3 +24,5 @@
 # Refactor error handling to use a custom exception hierarchy
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Remove the experimental feature that didn't make it into the release
