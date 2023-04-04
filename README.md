@@ -616,3 +616,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Fix the test that was flaky due to reliance on system time
 
 - Fix issue where empty input was not validated before passing to the parser
+
+- Simplify error messages so they are actionable for the end user
