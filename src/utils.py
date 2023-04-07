@@ -14,3 +14,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Correct the default value for the feature flag in production
