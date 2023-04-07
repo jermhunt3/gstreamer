@@ -22,3 +22,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Add validation for the config schema before applying settings
+
+# Refactor utils to use a single source of truth for default values
