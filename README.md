@@ -622,3 +622,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Handle the duplicate key case by merging the values instead of failing
 
 - Adjust the pool size to match the actual concurrency we need
+
+- Simplify the auth flow by using a single token source

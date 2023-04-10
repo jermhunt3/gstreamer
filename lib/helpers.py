@@ -32,3 +32,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Simplify the config merge logic so overrides are predictable
+
+# Implement retry logic for the API client when the remote returns 5xx
