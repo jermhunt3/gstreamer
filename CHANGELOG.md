@@ -24,3 +24,6 @@
 
 ## 2023-04-04
 - Add integration test that covers the full flow from request to response
+
+## 2023-04-10
+- Support environment-specific overrides via separate config files
