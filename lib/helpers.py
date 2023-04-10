@@ -30,3 +30,5 @@
 # Correct the docstring to match the actual behavior of the function
 
 # Correct the docstring to match the actual behavior of the function
+
+# Simplify the config merge logic so overrides are predictable
