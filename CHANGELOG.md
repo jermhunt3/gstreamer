@@ -27,3 +27,6 @@
 
 ## 2023-04-10
 - Support environment-specific overrides via separate config files
+
+## 2023-04-13
+- Simplify error messages so they are actionable for the end user

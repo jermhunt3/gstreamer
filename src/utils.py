@@ -22,3 +22,5 @@
 # Remove the deprecated wrapper and use the library API directly
 
 # Correct the comparison that was using the wrong operator
+
+# Correct the logic that determined whether to use cache or not
