@@ -628,3 +628,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Clean up duplicate logic between the sync and async code paths
 
 - Remove hardcoded credentials and move to env-based configuration
+
+- Implement request ID propagation for better tracing across services
