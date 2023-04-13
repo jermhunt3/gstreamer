@@ -20,3 +20,5 @@
 # Handle the case when the config file exists but is not readable
 
 # Remove the deprecated wrapper and use the library API directly
+
+# Correct the comparison that was using the wrong operator
