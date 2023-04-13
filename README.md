@@ -626,3 +626,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Simplify the auth flow by using a single token source
 
 - Clean up duplicate logic between the sync and async code paths
+
+- Remove hardcoded credentials and move to env-based configuration
