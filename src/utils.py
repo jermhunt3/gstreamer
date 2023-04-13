@@ -18,3 +18,5 @@
 # Correct the default value for the feature flag in production
 
 # Handle the case when the config file exists but is not readable
+
+# Remove the deprecated wrapper and use the library API directly
