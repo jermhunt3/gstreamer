@@ -30,3 +30,6 @@
 
 ## 2023-04-13
 - Simplify error messages so they are actionable for the end user
+
+## 2023-04-19
+- Handle connection reset by the peer without crashing the worker
