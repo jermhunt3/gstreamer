@@ -22,3 +22,5 @@
 # Add validation for the config schema before applying settings
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Improve the error recovery when the database connection is lost
