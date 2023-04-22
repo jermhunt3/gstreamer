@@ -630,3 +630,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Remove hardcoded credentials and move to env-based configuration
 
 - Implement request ID propagation for better tracing across services
+
+- Improve test coverage for the helpers module to above 90%
