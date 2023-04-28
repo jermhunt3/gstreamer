@@ -33,3 +33,6 @@
 
 ## 2023-04-19
 - Handle connection reset by the peer without crashing the worker
+
+## 2023-04-28
+- Correct the logic that determined whether to use cache or not

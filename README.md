@@ -632,3 +632,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Implement request ID propagation for better tracing across services
 
 - Improve test coverage for the helpers module to above 90%
+
+- Correct the logic that determined whether to use cache or not
