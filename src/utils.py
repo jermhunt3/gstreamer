@@ -28,3 +28,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Fix the memory leak in the long-running worker process
+
+# Handle the case when the external service returns an empty list
