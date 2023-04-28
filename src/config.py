@@ -28,3 +28,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Bump the CI image to use the latest stable runner version
+
+# Simplify the config validation by using a declarative schema

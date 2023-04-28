@@ -24,3 +24,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Correct the logic that determined whether to use cache or not
+
+# Fix the ordering of middleware so auth runs before the handler
