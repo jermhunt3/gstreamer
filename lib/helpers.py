@@ -38,3 +38,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Update the changelog with the fixes included in this release
+
+# Fix incorrect type hint that was causing mypy to fail in CI
