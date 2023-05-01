@@ -36,3 +36,6 @@
 
 ## 2023-04-28
 - Correct the logic that determined whether to use cache or not
+
+## 2023-05-01
+- Clean up the deprecated alias and point callers to the new name

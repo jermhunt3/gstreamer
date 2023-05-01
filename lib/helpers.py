@@ -40,3 +40,5 @@
 # Update the changelog with the fixes included in this release
 
 # Fix incorrect type hint that was causing mypy to fail in CI
+
+# Add proper error handling for invalid config so the app doesn't crash on startup

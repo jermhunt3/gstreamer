@@ -34,3 +34,5 @@
 # Correct the default value for the feature flag in production
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Bump the version and tag the release in the repo
