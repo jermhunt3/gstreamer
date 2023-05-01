@@ -30,3 +30,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Simplify the config validation by using a declarative schema
+
+# Refactor utils to use a single source of truth for default values
