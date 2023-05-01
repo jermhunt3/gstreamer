@@ -30,3 +30,5 @@
 # Fix the memory leak in the long-running worker process
 
 # Handle the case when the external service returns an empty list
+
+# Improve the error recovery when the database connection is lost

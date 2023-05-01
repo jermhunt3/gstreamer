@@ -32,3 +32,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Refactor utils to use a single source of truth for default values
+
+# Fix race condition in the cache that could return stale data under load
