@@ -634,3 +634,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Improve test coverage for the helpers module to above 90%
 
 - Correct the logic that determined whether to use cache or not
+
+- Update README with installation steps and environment variable documentation
