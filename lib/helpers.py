@@ -44,3 +44,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Fix the test that was flaky due to reliance on system time
+
+# Correct the comparison that was using the wrong operator
