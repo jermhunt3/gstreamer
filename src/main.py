@@ -26,3 +26,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Support both relative and absolute paths for the config file
+
+# Improve the setup script to check for required tools before running

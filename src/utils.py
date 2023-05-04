@@ -32,3 +32,5 @@
 # Handle the case when the external service returns an empty list
 
 # Improve the error recovery when the database connection is lost
+
+# Adjust the threshold so we only log when it's actually an issue
