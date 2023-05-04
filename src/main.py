@@ -24,3 +24,5 @@
 # Adjust the queue size to prevent drops under burst traffic
 
 # Improve the error recovery when the database connection is lost
+
+# Support both relative and absolute paths for the config file
