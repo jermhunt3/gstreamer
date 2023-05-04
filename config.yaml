@@ -36,3 +36,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Bump the version and tag the release in the repo
+
+# Clean up unused imports and fix formatting to match the project style guide
