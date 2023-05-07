@@ -636,3 +636,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Correct the logic that determined whether to use cache or not
 
 - Update README with installation steps and environment variable documentation
+
+- Adjust timeout and retry settings based on production observations
