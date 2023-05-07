@@ -28,3 +28,5 @@
 # Support both relative and absolute paths for the config file
 
 # Improve the setup script to check for required tools before running
+
+# Handle missing optional field in the response without raising

@@ -34,3 +34,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Remove obsolete workaround now that the upstream bug is fixed
