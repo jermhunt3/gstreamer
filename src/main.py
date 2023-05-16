@@ -30,3 +30,5 @@
 # Improve the setup script to check for required tools before running
 
 # Handle missing optional field in the response without raising
+
+# Improve test coverage for the helpers module to above 90%
