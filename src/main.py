@@ -34,3 +34,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Update the example config with all available options and comments

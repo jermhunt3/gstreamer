@@ -50,3 +50,5 @@
 # Correct the default value for the feature flag in production
 
 # Handle the redirect response and follow it to get the final resource
+
+# Adjust default timeout value to prevent premature connection drops
