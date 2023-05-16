@@ -48,3 +48,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Correct the default value for the feature flag in production
+
+# Handle the redirect response and follow it to get the final resource

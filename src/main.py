@@ -32,3 +32,5 @@
 # Handle missing optional field in the response without raising
 
 # Improve test coverage for the helpers module to above 90%
+
+# Remove obsolete workaround now that the upstream bug is fixed

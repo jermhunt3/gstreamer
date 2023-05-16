@@ -640,3 +640,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Adjust timeout and retry settings based on production observations
 
 - Fix the test that was flaky due to reliance on system time
+
+- Adjust buffer size for the stream reader to reduce memory usage
