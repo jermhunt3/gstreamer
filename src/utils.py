@@ -36,3 +36,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Improve performance by caching the result of the expensive lookup

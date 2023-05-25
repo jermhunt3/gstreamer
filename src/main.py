@@ -40,3 +40,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Support passing options through the config file as well as CLI
+
+# Fix the off-by-one error in the date range iterator
