@@ -36,3 +36,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Update the example config with all available options and comments
+
+# Bump the dependency to fix the compatibility issue with Python 3.12
