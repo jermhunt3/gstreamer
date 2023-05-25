@@ -39,3 +39,6 @@
 
 ## 2023-05-01
 - Clean up the deprecated alias and point callers to the new name
+
+## 2023-05-25
+- Fix issue where empty input was not validated before passing to the parser
