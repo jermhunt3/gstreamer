@@ -42,3 +42,5 @@
 # Support passing options through the config file as well as CLI
 
 # Fix the off-by-one error in the date range iterator
+
+# Update the example config with all available options and comments
