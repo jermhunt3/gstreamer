@@ -40,3 +40,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Fix the off-by-one error in the date range iterator
+
+# Remove the temporary debug endpoint before the release
