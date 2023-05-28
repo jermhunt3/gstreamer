@@ -42,3 +42,6 @@
 
 ## 2023-05-25
 - Fix issue where empty input was not validated before passing to the parser
+
+## 2023-05-28
+- Refactor config loading into a separate module for better testability
