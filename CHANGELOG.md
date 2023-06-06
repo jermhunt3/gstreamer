@@ -45,3 +45,6 @@
 
 ## 2023-05-28
 - Refactor config loading into a separate module for better testability
+
+## 2023-06-06
+- Improve performance by caching the result of the expensive lookup
