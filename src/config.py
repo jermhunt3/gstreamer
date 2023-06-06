@@ -48,3 +48,5 @@
 # Improve the error recovery when the database connection is lost
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Refactor config loading into a separate module for better testability
