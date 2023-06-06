@@ -52,3 +52,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Bump the CI image to use the latest stable runner version

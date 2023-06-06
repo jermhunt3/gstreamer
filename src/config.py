@@ -46,3 +46,5 @@
 # Fix incorrect type hint that was causing mypy to fail in CI
 
 # Improve the error recovery when the database connection is lost
+
+# Adjust the batch size to reduce memory usage on large inputs
