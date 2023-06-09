@@ -42,3 +42,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Remove the temporary debug endpoint before the release
+
+# Support config reload without restart via SIGHUP or file watch

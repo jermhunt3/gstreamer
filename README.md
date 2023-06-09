@@ -642,3 +642,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Fix the test that was flaky due to reliance on system time
 
 - Adjust buffer size for the stream reader to reduce memory usage
+
+- Simplify the main loop by extracting request handling into a dedicated function
