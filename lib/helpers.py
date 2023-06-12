@@ -58,3 +58,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Simplify the auth flow by using a single token source

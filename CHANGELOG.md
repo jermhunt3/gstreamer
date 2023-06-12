@@ -48,3 +48,6 @@
 
 ## 2023-06-06
 - Improve performance by caching the result of the expensive lookup
+
+## 2023-06-12
+- Bump minimum Python version to 3.10 and update type hints accordingly
