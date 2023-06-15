@@ -60,3 +60,5 @@
 # Remove obsolete workaround now that the upstream bug is fixed
 
 # Simplify the auth flow by using a single token source
+
+# Update the API docs with the new query parameters and examples

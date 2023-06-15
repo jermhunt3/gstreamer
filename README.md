@@ -646,3 +646,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Simplify the main loop by extracting request handling into a dedicated function
 
 - Add a unit test for the edge case when the list is empty
+
+- Handle the case when the external service returns an empty list
