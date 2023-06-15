@@ -44,3 +44,5 @@
 # Remove the temporary debug endpoint before the release
 
 # Support config reload without restart via SIGHUP or file watch
+
+# Simplify error messages so they are actionable for the end user
