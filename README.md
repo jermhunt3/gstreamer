@@ -644,3 +644,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Adjust buffer size for the stream reader to reduce memory usage
 
 - Simplify the main loop by extracting request handling into a dedicated function
+
+- Add a unit test for the edge case when the list is empty
