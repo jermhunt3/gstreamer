@@ -648,3 +648,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Add a unit test for the edge case when the list is empty
 
 - Handle the case when the external service returns an empty list
+
+- Adjust default timeout value to prevent premature connection drops
