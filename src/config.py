@@ -50,3 +50,5 @@
 # Adjust the batch size to reduce memory usage on large inputs
 
 # Refactor config loading into a separate module for better testability
+
+# Improve the CLI help text so it's clear how to use each option
