@@ -40,3 +40,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Support environment-specific overrides via separate config files
+
+# Add a note in the README about the breaking change in 2.0

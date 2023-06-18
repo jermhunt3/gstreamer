@@ -52,3 +52,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Support passing options through the config file as well as CLI
+
+# Correct the docstring to match the actual behavior of the function
