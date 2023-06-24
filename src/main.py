@@ -54,3 +54,5 @@
 # Support passing options through the config file as well as CLI
 
 # Correct the docstring to match the actual behavior of the function
+
+# Support loading config from multiple files with later overriding earlier
