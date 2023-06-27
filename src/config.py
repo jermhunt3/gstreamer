@@ -54,3 +54,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Update the changelog with the fixes included in this release
+
+# Implement request ID propagation for better tracing across services

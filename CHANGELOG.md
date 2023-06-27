@@ -51,3 +51,6 @@
 
 ## 2023-06-12
 - Bump minimum Python version to 3.10 and update type hints accordingly
+
+## 2023-06-27
+- Simplify the auth flow by using a single token source
