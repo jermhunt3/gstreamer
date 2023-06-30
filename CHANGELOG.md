@@ -57,3 +57,6 @@
 
 ## 2023-06-30
 - Bump the CI image to use the latest stable runner version
+
+## 2023-06-30
+- Refactor the main entry point to make it easier to test

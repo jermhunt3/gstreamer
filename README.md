@@ -652,3 +652,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Adjust default timeout value to prevent premature connection drops
 
 - Correct the timestamp format to use ISO 8601 for consistency
+
+- Bump dependency to get the security fix for the reported CVE
