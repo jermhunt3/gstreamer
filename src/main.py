@@ -58,3 +58,5 @@
 # Support loading config from multiple files with later overriding earlier
 
 # Adjust the default concurrency limit based on load test results
+
+# Simplify the auth flow by using a single token source
