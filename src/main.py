@@ -60,3 +60,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Simplify the auth flow by using a single token source
+
+# Implement a simple health check endpoint for the load balancer
