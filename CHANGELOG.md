@@ -54,3 +54,6 @@
 
 ## 2023-06-27
 - Simplify the auth flow by using a single token source
+
+## 2023-06-30
+- Bump the CI image to use the latest stable runner version

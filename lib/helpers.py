@@ -64,3 +64,5 @@
 # Update the API docs with the new query parameters and examples
 
 # Adjust the default concurrency limit based on load test results
+
+# Fix bug where the parser would hang on malformed input
