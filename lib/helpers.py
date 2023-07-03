@@ -66,3 +66,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Fix bug where the parser would hang on malformed input
+
+# Update README with installation steps and environment variable documentation
