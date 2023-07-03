@@ -58,3 +58,5 @@
 # Implement request ID propagation for better tracing across services
 
 # Adjust timeout and retry settings based on production observations
+
+# Remove obsolete workaround now that the upstream bug is fixed

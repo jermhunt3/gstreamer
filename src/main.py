@@ -62,3 +62,5 @@
 # Simplify the auth flow by using a single token source
 
 # Implement a simple health check endpoint for the load balancer
+
+# Improve test coverage for the helpers module to above 90%
