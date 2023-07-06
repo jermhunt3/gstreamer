@@ -656,3 +656,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Bump dependency to get the security fix for the reported CVE
 
 - Add a comment explaining why we disable the linter on this line
+
+- Correct the comparison that was using the wrong operator

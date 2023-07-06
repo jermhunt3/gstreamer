@@ -70,3 +70,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Improve the startup time by lazy-loading the heavy modules
