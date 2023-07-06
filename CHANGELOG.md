@@ -63,3 +63,6 @@
 
 ## 2023-07-06
 - Correct the formula used for calculating the backoff delay
+
+## 2023-07-06
+- Add integration tests for the new export endpoint
