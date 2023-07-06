@@ -60,3 +60,6 @@
 
 ## 2023-06-30
 - Refactor the main entry point to make it easier to test
+
+## 2023-07-06
+- Correct the formula used for calculating the backoff delay
