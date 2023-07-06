@@ -50,3 +50,5 @@
 # Refactor the main entry point to make it easier to test
 
 # Support environment-specific overrides via separate config files
+
+# Implement proper backoff with jitter for the retry logic
