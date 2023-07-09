@@ -66,3 +66,6 @@
 
 ## 2023-07-06
 - Add integration tests for the new export endpoint
+
+## 2023-07-09
+- Handle missing optional field in the response without raising

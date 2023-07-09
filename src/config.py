@@ -60,3 +60,5 @@
 # Adjust timeout and retry settings based on production observations
 
 # Remove obsolete workaround now that the upstream bug is fixed
+
+# Bump the CI image to use the latest stable runner version
