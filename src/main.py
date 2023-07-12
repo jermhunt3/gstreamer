@@ -66,3 +66,5 @@
 # Improve test coverage for the helpers module to above 90%
 
 # Bump the tool version and update the pre-commit hook config
+
+# Clean up duplicate logic between the sync and async code paths
