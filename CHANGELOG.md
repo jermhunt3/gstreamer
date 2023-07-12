@@ -69,3 +69,6 @@
 
 ## 2023-07-09
 - Handle missing optional field in the response without raising
+
+## 2023-07-12
+- Refactor the client to use async context manager for the session
