@@ -660,3 +660,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Correct the comparison that was using the wrong operator
 
 - Adjust buffer size for the stream reader to reduce memory usage
+
+- Fix the encoding issue when reading config files with non-ASCII

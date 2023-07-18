@@ -75,3 +75,6 @@
 
 ## 2023-07-18
 - Improve performance by caching the result of the expensive lookup
+
+## 2023-07-18
+- Bump version to 1.2.0 and add changelog entry for the new features
