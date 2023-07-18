@@ -72,3 +72,5 @@
 # Correct the default so it matches what the documentation says
 
 # Improve the startup time by lazy-loading the heavy modules
+
+# Clean up unused imports and fix formatting to match the project style guide

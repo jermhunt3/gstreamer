@@ -64,3 +64,5 @@
 # Bump the CI image to use the latest stable runner version
 
 # Correct the default path used when no config file is specified
+
+# Implement a small in-memory cache for the config to avoid re-reading

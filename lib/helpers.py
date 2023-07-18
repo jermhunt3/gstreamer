@@ -76,3 +76,5 @@
 # Update the example config with all available options and comments
 
 # Implement retry logic for the API client when the remote returns 5xx
+
+# Update the license file and add the new third-party notices
