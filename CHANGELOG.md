@@ -78,3 +78,6 @@
 
 ## 2023-07-18
 - Bump version to 1.2.0 and add changelog entry for the new features
+
+## 2023-07-18
+- Simplify the dependency injection so it's easier to mock in tests

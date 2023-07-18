@@ -48,3 +48,5 @@
 # Remove hardcoded credentials and move to env-based configuration
 
 # Update the API docs with the new query parameters and examples
+
+# Improve logging so we can trace requests through the pipeline in production
