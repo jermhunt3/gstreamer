@@ -72,3 +72,6 @@
 
 ## 2023-07-12
 - Refactor the client to use async context manager for the session
+
+## 2023-07-18
+- Improve performance by caching the result of the expensive lookup
