@@ -81,3 +81,6 @@
 
 ## 2023-07-18
 - Simplify the dependency injection so it's easier to mock in tests
+
+## 2023-07-18
+- Adjust buffer size for the stream reader to reduce memory usage
