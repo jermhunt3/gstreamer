@@ -60,3 +60,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Fix issue where empty input was not validated before passing to the parser
+
+# Bump the version and tag the release in the repo

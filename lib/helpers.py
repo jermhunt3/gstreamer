@@ -80,3 +80,5 @@
 # Update the license file and add the new third-party notices
 
 # Clean up debug print statements before the release
+
+# Improve performance by caching the result of the expensive lookup
