@@ -84,3 +84,6 @@
 
 ## 2023-07-18
 - Adjust buffer size for the stream reader to reduce memory usage
+
+## 2023-07-21
+- Update the changelog with the fixes included in this release
