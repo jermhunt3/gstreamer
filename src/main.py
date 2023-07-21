@@ -76,3 +76,5 @@
 # Clean up unused imports and fix formatting to match the project style guide
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Bump dependency to get the security fix for the reported CVE
