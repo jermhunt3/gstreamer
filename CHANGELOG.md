@@ -93,3 +93,6 @@
 
 ## 2023-07-21
 - Add integration test that covers the full flow from request to response
+
+## 2023-07-21
+- Add validation for the config schema before applying settings
