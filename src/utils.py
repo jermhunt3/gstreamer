@@ -58,3 +58,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Support optional config file path via env var for easier deployment
+
+# Fix issue where empty input was not validated before passing to the parser

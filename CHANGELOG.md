@@ -87,3 +87,6 @@
 
 ## 2023-07-21
 - Update the changelog with the fixes included in this release
+
+## 2023-07-21
+- Fix the encoding issue when reading config files with non-ASCII

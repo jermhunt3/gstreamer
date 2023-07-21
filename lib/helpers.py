@@ -78,3 +78,5 @@
 # Implement retry logic for the API client when the remote returns 5xx
 
 # Update the license file and add the new third-party notices
+
+# Clean up debug print statements before the release
