@@ -66,3 +66,5 @@
 # Correct the default path used when no config file is specified
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Fix bug where the parser would hang on malformed input

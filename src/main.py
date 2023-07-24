@@ -78,3 +78,5 @@
 # Adjust log level for noisy messages that were filling the logs
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Add integration tests for the new export endpoint

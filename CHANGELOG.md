@@ -96,3 +96,6 @@
 
 ## 2023-07-21
 - Add validation for the config schema before applying settings
+
+## 2023-07-24
+- Clean up the test fixtures and move shared data to a single file
