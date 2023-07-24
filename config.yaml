@@ -54,3 +54,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Correct the default so it matches what the documentation says
+
+# Add integration test that covers the full flow from request to response
