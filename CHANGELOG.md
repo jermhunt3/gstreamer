@@ -99,3 +99,6 @@
 
 ## 2023-07-24
 - Clean up the test fixtures and move shared data to a single file
+
+## 2023-07-24
+- Bump dependency to get the security fix for the reported CVE

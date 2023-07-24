@@ -68,3 +68,5 @@
 # Implement a small in-memory cache for the config to avoid re-reading
 
 # Fix bug where the parser would hang on malformed input
+
+# Remove the experimental feature that didn't make it into the release
