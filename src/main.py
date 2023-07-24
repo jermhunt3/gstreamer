@@ -80,3 +80,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Add integration tests for the new export endpoint
+
+# Implement a simple health check endpoint for the load balancer
