@@ -666,3 +666,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Improve the error recovery when the database connection is lost
 
 - Adjust buffer size for the stream reader to reduce memory usage
+
+- Support config reload without restart via SIGHUP or file watch
