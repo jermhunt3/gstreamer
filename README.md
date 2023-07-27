@@ -664,3 +664,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Fix the encoding issue when reading config files with non-ASCII
 
 - Improve the error recovery when the database connection is lost
+
+- Adjust buffer size for the stream reader to reduce memory usage
