@@ -102,3 +102,6 @@
 
 ## 2023-07-24
 - Bump dependency to get the security fix for the reported CVE
+
+## 2023-07-27
+- Handle the partial write case and retry the remaining bytes
