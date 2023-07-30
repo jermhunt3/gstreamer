@@ -72,3 +72,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Improve the error recovery when the database connection is lost
+
+# Add integration test that covers the full flow from request to response

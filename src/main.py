@@ -84,3 +84,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Simplify the build script by using the same steps for dev and prod
+
+# Handle connection reset by the peer without crashing the worker
