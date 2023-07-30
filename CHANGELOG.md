@@ -105,3 +105,6 @@
 
 ## 2023-07-27
 - Handle the partial write case and retry the remaining bytes
+
+## 2023-07-30
+- Simplify the dependency injection so it's easier to mock in tests
