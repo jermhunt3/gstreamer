@@ -676,3 +676,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Remove obsolete workaround now that the upstream bug is fixed
 
 - Refactor error handling to use a custom exception hierarchy
+
+- Support passing secrets via a separate file for security

@@ -84,3 +84,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Adjust the pool size to match the actual concurrency we need
+
+# Bump the tool version and update the pre-commit hook config
