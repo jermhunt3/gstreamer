@@ -86,3 +86,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Handle connection reset by the peer without crashing the worker
+
+# Clean up the deprecated alias and point callers to the new name

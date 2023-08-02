@@ -62,3 +62,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Bump the version and tag the release in the repo
+
+# Correct the comparison that was using the wrong operator
