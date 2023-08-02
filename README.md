@@ -672,3 +672,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Handle the duplicate key case by merging the values instead of failing
 
 - Update the license file and add the new third-party notices
+
+- Remove obsolete workaround now that the upstream bug is fixed
