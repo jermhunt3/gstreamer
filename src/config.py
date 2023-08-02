@@ -76,3 +76,5 @@
 # Add integration test that covers the full flow from request to response
 
 # Update README with installation steps and environment variable documentation
+
+# Implement a simple metrics endpoint for Prometheus scraping
