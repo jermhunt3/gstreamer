@@ -78,3 +78,5 @@
 # Update README with installation steps and environment variable documentation
 
 # Implement a simple metrics endpoint for Prometheus scraping
+
+# Clean up debug print statements before the release

@@ -678,3 +678,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Refactor error handling to use a custom exception hierarchy
 
 - Support passing secrets via a separate file for security
+
+- Refactor exports so the public API is clearer and easier to use
