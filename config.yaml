@@ -60,3 +60,5 @@
 # Fix the off-by-one error in the date range iterator
 
 # Correct the default so it matches what the documentation says
+
+# Clean up the test fixtures and move shared data to a single file

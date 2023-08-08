@@ -108,3 +108,6 @@
 
 ## 2023-07-30
 - Simplify the dependency injection so it's easier to mock in tests
+
+## 2023-08-08
+- Implement proper cleanup of resources when the process receives SIGTERM
