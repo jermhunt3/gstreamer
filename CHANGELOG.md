@@ -111,3 +111,6 @@
 
 ## 2023-08-08
 - Implement proper cleanup of resources when the process receives SIGTERM
+
+## 2023-08-08
+- Clean up the deprecated alias and point callers to the new name
