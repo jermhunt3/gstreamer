@@ -680,3 +680,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Support passing secrets via a separate file for security
 
 - Refactor exports so the public API is clearer and easier to use
+
+- Fix issue where empty input was not validated before passing to the parser
