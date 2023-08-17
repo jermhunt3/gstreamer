@@ -92,3 +92,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Add a small delay between retries to avoid thundering herd
+
+# Handle the redirect response and follow it to get the final resource
