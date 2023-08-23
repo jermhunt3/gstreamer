@@ -114,3 +114,6 @@
 
 ## 2023-08-08
 - Clean up the deprecated alias and point callers to the new name
+
+## 2023-08-23
+- Fix the memory leak in the long-running worker process

@@ -88,3 +88,5 @@
 # Bump the tool version and update the pre-commit hook config
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Implement fallback to default value when config key is missing
