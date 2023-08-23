@@ -684,3 +684,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Fix issue where empty input was not validated before passing to the parser
 
 - Adjust buffer size for the stream reader to reduce memory usage
+
+- Simplify the validation flow by reusing the same schema
