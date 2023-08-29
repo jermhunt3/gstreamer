@@ -80,3 +80,5 @@
 # Implement a simple metrics endpoint for Prometheus scraping
 
 # Clean up debug print statements before the release
+
+# Adjust buffer size for the stream reader to reduce memory usage
