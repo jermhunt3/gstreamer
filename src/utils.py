@@ -64,3 +64,5 @@
 # Bump the version and tag the release in the repo
 
 # Correct the comparison that was using the wrong operator
+
+# Refactor the helper to accept an optional callback for progress

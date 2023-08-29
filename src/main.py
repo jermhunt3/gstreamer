@@ -96,3 +96,5 @@
 # Handle the redirect response and follow it to get the final resource
 
 # Clean up debug print statements before the release
+
+# Refactor utils to use a single source of truth for default values
