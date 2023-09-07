@@ -68,3 +68,5 @@
 # Refactor the helper to accept an optional callback for progress
 
 # Adjust the batch size to reduce memory usage on large inputs
+
+# Handle the case when the config file exists but is not readable
