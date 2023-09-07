@@ -98,3 +98,5 @@
 # Clean up debug print statements before the release
 
 # Refactor utils to use a single source of truth for default values
+
+# Add a smoke test that runs in CI to catch obvious regressions

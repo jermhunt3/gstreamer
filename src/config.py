@@ -82,3 +82,5 @@
 # Clean up debug print statements before the release
 
 # Adjust buffer size for the stream reader to reduce memory usage
+
+# Correct the formula used for calculating the backoff delay
