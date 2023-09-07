@@ -90,3 +90,5 @@
 # Adjust buffer size for the stream reader to reduce memory usage
 
 # Implement fallback to default value when config key is missing
+
+# Correct the formula used for calculating the backoff delay
