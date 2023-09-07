@@ -74,3 +74,5 @@
 # Implement a simple health check endpoint for the load balancer
 
 # Implement a small in-memory cache for the config to avoid re-reading
+
+# Fix issue where empty input was not validated before passing to the parser

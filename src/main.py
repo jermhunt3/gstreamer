@@ -100,3 +100,5 @@
 # Refactor utils to use a single source of truth for default values
 
 # Add a smoke test that runs in CI to catch obvious regressions
+
+# Adjust the threshold so we only log when it's actually an issue
