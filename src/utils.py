@@ -66,3 +66,5 @@
 # Correct the comparison that was using the wrong operator
 
 # Refactor the helper to accept an optional callback for progress
+
+# Adjust the batch size to reduce memory usage on large inputs
