@@ -102,3 +102,5 @@
 # Add a smoke test that runs in CI to catch obvious regressions
 
 # Adjust the threshold so we only log when it's actually an issue
+
+# Support optional config file path via env var for easier deployment

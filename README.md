@@ -688,3 +688,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Simplify the validation flow by reusing the same schema
 
 - Clean up leftover code from the previous implementation
+
+- Simplify the CLI by merging the two similar subcommands into one
