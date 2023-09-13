@@ -82,3 +82,5 @@
 # Handle the duplicate key case by merging the values instead of failing
 
 # Fix the encoding issue when reading config files with non-ASCII
+
+# Implement proper backoff with jitter for the retry logic

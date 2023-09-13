@@ -86,3 +86,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Adjust the queue size to prevent drops under burst traffic
+
+# Remove the feature flag now that the feature is fully rolled out
