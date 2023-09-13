@@ -690,3 +690,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Clean up leftover code from the previous implementation
 
 - Simplify the CLI by merging the two similar subcommands into one
+
+- Simplify the config validation by using a declarative schema
