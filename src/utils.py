@@ -74,3 +74,5 @@
 # Adjust the default concurrency limit based on load test results
 
 # Clean up the commented-out code that was left from debugging
+
+# Handle timeout gracefully and return a clear error to the caller

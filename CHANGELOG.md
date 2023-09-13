@@ -120,3 +120,6 @@
 
 ## 2023-09-13
 - Handle edge case when the response body is empty but status is 200
+
+## 2023-09-13
+- Clean up debug print statements before the release

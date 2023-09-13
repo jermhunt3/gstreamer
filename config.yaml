@@ -80,3 +80,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Handle the duplicate key case by merging the values instead of failing
+
+# Fix the encoding issue when reading config files with non-ASCII
