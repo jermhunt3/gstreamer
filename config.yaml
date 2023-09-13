@@ -78,3 +78,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Bump the dependency to fix the compatibility issue with Python 3.12
+
+# Handle the duplicate key case by merging the values instead of failing

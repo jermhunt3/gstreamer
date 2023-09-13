@@ -117,3 +117,6 @@
 
 ## 2023-08-23
 - Fix the memory leak in the long-running worker process
+
+## 2023-09-13
+- Handle edge case when the response body is empty but status is 200
