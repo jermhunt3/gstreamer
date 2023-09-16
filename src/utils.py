@@ -76,3 +76,5 @@
 # Clean up the commented-out code that was left from debugging
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Bump the Docker base image to get the latest security patches

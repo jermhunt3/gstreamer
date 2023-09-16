@@ -104,3 +104,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Support optional config file path via env var for easier deployment
+
+# Clean up duplicate logic between the sync and async code paths
