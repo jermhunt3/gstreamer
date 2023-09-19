@@ -126,3 +126,6 @@
 
 ## 2023-09-19
 - Handle the partial write case and retry the remaining bytes
+
+## 2023-09-19
+- Handle missing optional field in the response without raising
