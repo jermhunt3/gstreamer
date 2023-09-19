@@ -123,3 +123,6 @@
 
 ## 2023-09-13
 - Clean up debug print statements before the release
+
+## 2023-09-19
+- Handle the partial write case and retry the remaining bytes

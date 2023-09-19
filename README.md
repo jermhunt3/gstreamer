@@ -694,3 +694,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Simplify the config validation by using a declarative schema
 
 - Handle the duplicate key case by merging the values instead of failing
+
+- Bump the CI image to use the latest stable runner version
