@@ -129,3 +129,6 @@
 
 ## 2023-09-19
 - Handle missing optional field in the response without raising
+
+## 2023-09-22
+- Fix the test that was flaky due to reliance on system time

@@ -696,3 +696,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Handle the duplicate key case by merging the values instead of failing
 
 - Bump the CI image to use the latest stable runner version
+
+- Remove the feature flag now that the feature is fully rolled out

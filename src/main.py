@@ -106,3 +106,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Support passing secrets via a separate file for security
