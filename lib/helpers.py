@@ -102,3 +102,5 @@
 # Update the deployment docs with the new environment variables
 
 # Add a unit test for the edge case when the list is empty
+
+# Adjust default timeout value to prevent premature connection drops
