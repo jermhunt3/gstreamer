@@ -84,3 +84,5 @@
 # Bump the version and tag the release in the repo
 
 # Correct the formula used for calculating the backoff delay
+
+# Handle timeout gracefully and return a clear error to the caller
