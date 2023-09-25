@@ -108,3 +108,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Support passing secrets via a separate file for security
+
+# Correct the comparison that was using the wrong operator

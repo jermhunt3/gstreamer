@@ -82,3 +82,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Bump the version and tag the release in the repo
+
+# Correct the formula used for calculating the backoff delay
