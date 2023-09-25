@@ -104,3 +104,5 @@
 # Add a unit test for the edge case when the list is empty
 
 # Adjust default timeout value to prevent premature connection drops
+
+# Handle timeout gracefully and return a clear error to the caller
