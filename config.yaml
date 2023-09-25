@@ -86,3 +86,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Refactor the parser to use a proper state machine instead of regex
+
+# Update documentation to reflect the new API and usage examples
