@@ -110,3 +110,5 @@
 # Support passing secrets via a separate file for security
 
 # Correct the comparison that was using the wrong operator
+
+# Fix the ordering of middleware so auth runs before the handler
