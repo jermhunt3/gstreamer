@@ -86,3 +86,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Handle timeout gracefully and return a clear error to the caller
+
+# Support config reload without restart via SIGHUP or file watch

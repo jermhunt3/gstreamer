@@ -92,3 +92,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Update dependencies and resolve compatibility warning from pytest
+
+# Improve the CLI help text so it's clear how to use each option
