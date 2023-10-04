@@ -94,3 +94,5 @@
 # Update dependencies and resolve compatibility warning from pytest
 
 # Improve the CLI help text so it's clear how to use each option
+
+# Remove the temporary debug endpoint before the release
