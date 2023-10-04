@@ -90,3 +90,5 @@
 # Support config reload without restart via SIGHUP or file watch
 
 # Clean up debug print statements before the release
+
+# Update the example config with all available options and comments

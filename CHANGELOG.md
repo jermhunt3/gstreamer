@@ -135,3 +135,6 @@
 
 ## 2023-10-04
 - Remove the feature flag now that the feature is fully rolled out
+
+## 2023-10-04
+- Handle connection reset by the peer without crashing the worker
