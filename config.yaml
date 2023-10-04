@@ -94,3 +94,5 @@
 # Support optional config file path via env var for easier deployment
 
 # Support both relative and absolute paths for the config file
+
+# Fix issue where empty input was not validated before passing to the parser
