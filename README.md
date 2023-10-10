@@ -700,3 +700,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Remove the feature flag now that the feature is fully rolled out
 
 - Handle timeout gracefully and return a clear error to the caller
+
+- Improve test coverage for the helpers module to above 90%
