@@ -138,3 +138,6 @@
 
 ## 2023-10-04
 - Handle connection reset by the peer without crashing the worker
+
+## 2023-10-10
+- Support passing options through the config file as well as CLI

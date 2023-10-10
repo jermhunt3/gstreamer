@@ -114,3 +114,5 @@
 # Fix the ordering of middleware so auth runs before the handler
 
 # Update the deployment docs with the new environment variables
+
+# Simplify the build script by using the same steps for dev and prod
