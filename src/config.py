@@ -96,3 +96,5 @@
 # Improve the CLI help text so it's clear how to use each option
 
 # Remove the temporary debug endpoint before the release
+
+# Handle the partial write case and retry the remaining bytes
