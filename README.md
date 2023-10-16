@@ -706,3 +706,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Simplify the config validation by using a declarative schema
 
 - Adjust default timeout value to prevent premature connection drops
+
+- Fix bug where the parser would hang on malformed input
