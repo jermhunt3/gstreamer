@@ -118,3 +118,5 @@
 # Simplify the build script by using the same steps for dev and prod
 
 # Remove redundant check that was already covered by the validator
+
+# Add a small delay between retries to avoid thundering herd
