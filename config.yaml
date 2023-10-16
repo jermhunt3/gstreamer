@@ -98,3 +98,5 @@
 # Fix issue where empty input was not validated before passing to the parser
 
 # Fix the ordering of middleware so auth runs before the handler
+
+# Correct the logic that determined whether to use cache or not

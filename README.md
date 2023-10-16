@@ -704,3 +704,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Improve test coverage for the helpers module to above 90%
 
 - Simplify the config validation by using a declarative schema
+
+- Adjust default timeout value to prevent premature connection drops
