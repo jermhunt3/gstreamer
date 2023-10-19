@@ -92,3 +92,5 @@
 # Clean up debug print statements before the release
 
 # Update the example config with all available options and comments
+
+# Clean up the TODO comments that were already addressed
