@@ -122,3 +122,5 @@
 # Add a small delay between retries to avoid thundering herd
 
 # Update the contributing guide with the new review process
+
+# Clean up the formatting and run the linter on the changed files
