@@ -124,3 +124,5 @@
 # Update the contributing guide with the new review process
 
 # Clean up the formatting and run the linter on the changed files
+
+# Correct the default so it matches what the documentation says
