@@ -106,3 +106,5 @@
 # Remove the experimental feature that didn't make it into the release
 
 # Support both YAML and JSON config formats for flexibility
+
+# Simplify the build script by using the same steps for dev and prod
