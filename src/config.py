@@ -106,3 +106,5 @@
 # Adjust the threshold so we only log when it's actually an issue
 
 # Implement proper backoff with jitter for the retry logic
+
+# Refactor the data layer to separate read and write paths
