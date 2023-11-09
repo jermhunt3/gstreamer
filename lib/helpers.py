@@ -120,3 +120,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Simplify the config validation by using a declarative schema
+
+# Remove the feature flag now that the feature is fully rolled out
