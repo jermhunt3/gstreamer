@@ -122,3 +122,5 @@
 # Simplify the config validation by using a declarative schema
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Handle connection reset by the peer without crashing the worker
