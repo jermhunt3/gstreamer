@@ -708,3 +708,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Adjust default timeout value to prevent premature connection drops
 
 - Fix bug where the parser would hang on malformed input
+
+- Add proper error handling for invalid config so the app doesn't crash on startup

@@ -108,3 +108,5 @@
 # Implement proper backoff with jitter for the retry logic
 
 # Refactor the data layer to separate read and write paths
+
+# Implement fallback to default value when config key is missing
