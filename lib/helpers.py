@@ -118,3 +118,5 @@
 # Bump the dependency to fix the compatibility issue with Python 3.12
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Simplify the config validation by using a declarative schema
