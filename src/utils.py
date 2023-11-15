@@ -100,3 +100,5 @@
 # Clean up debug print statements before the release
 
 # Clean up duplicate logic between the sync and async code paths
+
+# Clean up the formatting and run the linter on the changed files

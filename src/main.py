@@ -128,3 +128,5 @@
 # Correct the default so it matches what the documentation says
 
 # Remove the feature flag now that the feature is fully rolled out
+
+# Handle timeout gracefully and return a clear error to the caller
