@@ -124,3 +124,5 @@
 # Remove the feature flag now that the feature is fully rolled out
 
 # Handle connection reset by the peer without crashing the worker
+
+# Clean up the formatting and run the linter on the changed files
