@@ -712,3 +712,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Add proper error handling for invalid config so the app doesn't crash on startup
 
 - Remove obsolete workaround now that the upstream bug is fixed
+
+- Update the deployment docs with the new environment variables
