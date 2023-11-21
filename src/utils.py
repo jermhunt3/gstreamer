@@ -102,3 +102,5 @@
 # Clean up duplicate logic between the sync and async code paths
 
 # Clean up the formatting and run the linter on the changed files
+
+# Simplify the validation flow by reusing the same schema
