@@ -104,3 +104,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Simplify the validation flow by reusing the same schema
+
+# Improve error message when the required env var is not set
