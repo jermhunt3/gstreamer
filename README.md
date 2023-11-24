@@ -714,3 +714,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Remove obsolete workaround now that the upstream bug is fixed
 
 - Update the deployment docs with the new environment variables
+
+- Fix the memory leak in the long-running worker process
