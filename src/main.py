@@ -132,3 +132,5 @@
 # Handle timeout gracefully and return a clear error to the caller
 
 # Simplify the CLI by merging the two similar subcommands into one
+
+# Handle missing optional field in the response without raising
