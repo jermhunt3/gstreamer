@@ -112,3 +112,5 @@
 # Improve performance by caching the result of the expensive lookup
 
 # Support optional config file path via env var for easier deployment
+
+# Bump dependency to get the security fix for the reported CVE

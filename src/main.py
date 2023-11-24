@@ -134,3 +134,5 @@
 # Simplify the CLI by merging the two similar subcommands into one
 
 # Handle missing optional field in the response without raising
+
+# Support both YAML and JSON config formats for flexibility

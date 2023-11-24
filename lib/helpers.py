@@ -128,3 +128,5 @@
 # Clean up the formatting and run the linter on the changed files
 
 # Clean up the test fixtures and move shared data to a single file
+
+# Improve logging so we can trace requests through the pipeline in production
