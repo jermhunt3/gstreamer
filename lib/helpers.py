@@ -130,3 +130,5 @@
 # Clean up the test fixtures and move shared data to a single file
 
 # Improve logging so we can trace requests through the pipeline in production
+
+# Clean up duplicate logic between the sync and async code paths
