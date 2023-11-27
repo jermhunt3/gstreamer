@@ -116,3 +116,5 @@
 # Bump dependency to get the security fix for the reported CVE
 
 # Fix the test that was flaky due to reliance on system time
+
+# Support passing options through the config file as well as CLI
