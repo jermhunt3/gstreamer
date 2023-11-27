@@ -112,3 +112,5 @@
 # Implement fallback to default value when config key is missing
 
 # Bump the library version and pin the dependency in requirements
+
+# Fix issue where empty input was not validated before passing to the parser
