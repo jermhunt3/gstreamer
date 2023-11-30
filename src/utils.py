@@ -108,3 +108,5 @@
 # Improve error message when the required env var is not set
 
 # Remove the unused parameter that was left from an old refactor
+
+# Add proper error handling for invalid config so the app doesn't crash on startup
