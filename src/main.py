@@ -136,3 +136,5 @@
 # Handle missing optional field in the response without raising
 
 # Support both YAML and JSON config formats for flexibility
+
+# Correct the formula used for calculating the backoff delay
