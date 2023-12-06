@@ -136,3 +136,5 @@
 # Simplify error messages so they are actionable for the end user
 
 # Improve the default config so it works out of the box for dev
+
+# Simplify the config validation by using a declarative schema
