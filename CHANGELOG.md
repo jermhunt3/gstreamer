@@ -147,3 +147,6 @@
 
 ## 2023-10-16
 - Refactor config loading into a separate module for better testability
+
+## 2023-12-06
+- Update dependencies and resolve compatibility warning from pytest
