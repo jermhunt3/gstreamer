@@ -138,3 +138,5 @@
 # Improve the default config so it works out of the box for dev
 
 # Simplify the config validation by using a declarative schema
+
+# Update the API docs with the new query parameters and examples
