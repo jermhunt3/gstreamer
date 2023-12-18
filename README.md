@@ -716,3 +716,5 @@ GStreamer applications such as `gst-launch-1.0`. You just have to copy the file 
 - Update the deployment docs with the new environment variables
 
 - Fix the memory leak in the long-running worker process
+
+- Handle the partial write case and retry the remaining bytes
