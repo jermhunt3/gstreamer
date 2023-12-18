@@ -112,3 +112,5 @@
 # Add proper error handling for invalid config so the app doesn't crash on startup
 
 # Bump dependency to get the security fix for the reported CVE
+
+# Update the contributing guide with the new review process
