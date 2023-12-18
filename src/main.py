@@ -140,3 +140,5 @@
 # Correct the formula used for calculating the backoff delay
 
 # Adjust log level for noisy messages that were filling the logs
+
+# Correct the default so it matches what the documentation says
